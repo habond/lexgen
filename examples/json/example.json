@@ -1,0 +1,21 @@
+{
+  "name": "lexgen",
+  "version": "0.1.0",
+  "description": "A lexer generator for Python",
+  "active": true,
+  "deprecated": false,
+  "config": null,
+  "downloads": 12345,
+  "rating": 4.5,
+  "scientific": 1.23e-4,
+  "features": [
+    "grammar parsing",
+    "token generation",
+    "position tracking"
+  ],
+  "metadata": {
+    "author": "Developer",
+    "license": "MIT",
+    "tags": ["lexer", "parser", "compiler"]
+  }
+}

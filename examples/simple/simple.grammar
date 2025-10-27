@@ -1,0 +1,11 @@
+# Simple Grammar
+# A minimal example with just identifiers and numbers
+
+# Whitespace
+WHITESPACE: /\s+/ @skip
+
+# Numbers (integers only)
+NUMBER: /[0-9]+/
+
+# Identifiers (letters and underscores)
+IDENTIFIER: /[a-zA-Z_]+/

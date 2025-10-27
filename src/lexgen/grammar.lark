@@ -1,0 +1,20 @@
+// Lark grammar for parsing lexgen grammar files
+// Format: TOKEN_NAME: /pattern/ [@attribute ...]
+
+start: (rule | COMMENT | NEWLINE)*
+
+rule: TOKEN_NAME ":" "/" PATTERN "/" metadata?
+
+metadata: attribute+
+
+attribute: "@" ATTRIBUTE_NAME
+
+TOKEN_NAME: /[A-Z][A-Z0-9_]*/
+
+PATTERN: /(\\.|[^\/\n])+/
+ATTRIBUTE_NAME: /[a-z][a-z0-9_]*/
+COMMENT: /#[^\n]*/
+NEWLINE: /\n/
+
+%import common.WS_INLINE
+%ignore WS_INLINE

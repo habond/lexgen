@@ -1,0 +1,19 @@
+x = 10;
+y = 20.5;
+result = x + y * 2;
+
+sum = 1 + 2 + 3;
+difference = 10 - 5;
+product = 3 * 4;
+quotient = 20 / 4;
+remainder = 17 % 5;
+exponent = 2 ** 8;
+
+is_equal = (x == y);
+not_equal = (x != y);
+less = (x < y);
+greater = (x > y);
+less_or_equal = (x <= y);
+greater_or_equal = (x >= y);
+
+final = (a + b) * (c - d) / 2.5;
